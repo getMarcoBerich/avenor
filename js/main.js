@@ -46,7 +46,7 @@ if (form && success) {
     if (error) error.hidden = true;
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/marcoberich1991@gmail.com", {
+      const response = await fetch("https://formsubmit.co/ajax/3b243fec52392833abfab1e92018ef5f", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
