@@ -28,6 +28,63 @@ if (header && toggle) {
   });
 }
 
+const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reveals = document.querySelectorAll(".reveal");
+
+if (reveals.length) {
+  if (!motionOk || !("IntersectionObserver" in window)) {
+    reveals.forEach((item) => item.classList.add("is-visible"));
+  } else {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        });
+      },
+      { threshold: 0.18, rootMargin: "0px 0px -8% 0px" }
+    );
+    reveals.forEach((item) => observer.observe(item));
+  }
+}
+
+const runtime = document.querySelector("[data-runtime]");
+
+if (runtime) {
+  const field = (name) => runtime.querySelector(`[data-field="${name}"]`);
+  const rules = field("rules");
+  const script = field("script");
+  const mode = field("mode");
+  const viewport = field("viewport");
+
+  if (rules) {
+    const sheet = [...document.styleSheets].find((item) => item.href && item.href.includes("styles.css"));
+    try {
+      rules.textContent = sheet ? String(sheet.cssRules.length) : "styles.css";
+    } catch {
+      rules.textContent = "styles.css";
+    }
+  }
+
+  if (script) {
+    const file = [...document.scripts].find((item) => item.src && item.src.includes("main.js"));
+    script.textContent = file ? "main.js" : "inline";
+  }
+
+  if (mode) {
+    mode.textContent = document.compatMode === "CSS1Compat" ? "standards" : document.compatMode;
+  }
+
+  if (viewport) {
+    const paintViewport = () => {
+      viewport.textContent = `${window.innerWidth} × ${window.innerHeight}`;
+    };
+    paintViewport();
+    window.addEventListener("resize", paintViewport, { passive: true });
+  }
+}
+
 const form = document.querySelector("[data-contact-form]");
 const success = document.querySelector("[data-contact-success]");
 const error = document.querySelector("[data-contact-error]");
