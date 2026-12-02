@@ -3,7 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <base href="/hr/">
+  <script>
+    (function () {
+      var path = location.pathname;
+      if (!path.endsWith("/")) {
+        var leaf = path.slice(path.lastIndexOf("/") + 1);
+        path = leaf === "hr" ? path + "/" : path.slice(0, path.lastIndexOf("/") + 1);
+      }
+      document.write('<base href="' + path + '">');
+    })();
+  </script>
   <title>Avenor Tech</title>
   <meta name="description" content="Avenor Tech radi web stranice i web aplikacije.">
   <link rel="alternate" hreflang="en" href="../index.html">
