@@ -178,6 +178,28 @@ a {
   gap: 8px;
 }
 
+.lang {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-right: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.lang a,
+.lang span {
+  padding: 6px 5px;
+  color: rgba(255, 255, 255, 0.45);
+  text-decoration: none;
+}
+
+.lang a:hover,
+.lang [aria-current="true"] {
+  color: #fff;
+}
+
 a.nav-cta {
   display: none;
 }

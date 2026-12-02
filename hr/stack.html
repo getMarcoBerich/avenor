@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="/hr/">
+  <title>Stack | Avenor Tech</title>
+  <meta name="description" content="Tehnologija s kojom Avenor Tech radi, od HTML-a, CSS-a i Reacta do Nodea, baza, testiranja, Dockera i objave.">
+  <link rel="alternate" hreflang="en" href="../stack.html">
+  <link rel="alternate" hreflang="hr" href="stack.html">
+  <link rel="alternate" hreflang="x-default" href="../stack.html">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Preskoči na sadržaj</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><strong>AVENOR</strong><span>TECH</span></a>
+      <nav class="nav" id="site-nav" aria-label="Glavni">
+        <a href="index.html">Početna</a>
+        <a href="services.html">Usluge</a>
+        <a href="work.html">Rad</a>
+        <a href="about.html">O nama</a>
+        <a href="stack.html" aria-current="page">Stack</a>
+        <a href="contact.html">Kontakt</a>
+        <a class="btn btn-primary nav-cta" href="contact.html">Započni projekt <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9.5 4.5 13 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </nav>
+      <div class="header-end">
+        <nav class="lang" aria-label="Jezik">
+          <a href="../stack.html" hreflang="en" lang="en" aria-label="English">EN</a>
+          <span lang="hr" aria-current="true">HR</span>
+        </nav>
+        <a class="btn btn-primary btn-sm header-cta" href="contact.html">Započni projekt <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9.5 4.5 13 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">Izbornik</span><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Za programere</p>
+        <h1>Tehnologija iza posla.</h1>
+        <p class="lead">Alati koje koristimo, od preglednika do poslužitelja, baze i objave.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="stack-block">
+          <div class="stack-intro">
+            <div>
+              <p class="eyebrow">Ova stranica</p>
+              <h2>Statične datoteke, koje čita preglednik.</h2>
+              <p>Javna stranica je skup HTML dokumenata, jedan stil i jedna skripta. Marketinške stranice ostaju dokumenti. Sučelja aplikacija prelaze na React kad proizvod treba stanje, usmjeravanje i dijelove koji se ponovno koriste.</p>
+            </div>
+            <figure class="tree-wrap">
+              <figcaption class="sr-only">Datoteke od kojih je ova stranica</figcaption>
+              <pre class="tree"><code>avenor/
+├─ <span>*.html</span>            <em>dokumenti</em>
+├─ <span>css/styles.css</span>    <em>izgled</em>
+├─ <span>js/main.js</span>        <em>ponašanje</em>
+└─ <span>images/</span>           <em>slike</em></code></pre>
+            </figure>
+          </div>
+
+          <dl class="runtime" data-runtime>
+            <div>
+              <dt>CSS pravila</dt>
+              <dd data-field="rules">čitam…</dd>
+            </div>
+            <div>
+              <dt>Skripta</dt>
+              <dd data-field="script">čitam…</dd>
+            </div>
+            <div>
+              <dt>Način prikaza</dt>
+              <dd data-field="mode">čitam…</dd>
+            </div>
+            <div>
+              <dt>Prozor</dt>
+              <dd data-field="viewport">čitam…</dd>
+            </div>
+          </dl>
+          <p class="runtime-note">Te brojke čitaju se s ove stranice u vašem pregledniku.</p>
+
+          <ol class="pipeline">
+            <li>
+              <span>01</span>
+              <h3>Zahtjev</h3>
+              <p>Preglednik traži ovaj URL. DNS i poslužitelj pretvaraju ga u datoteku.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <h3>Dokument</h3>
+              <p>Odgovor je HTML. Orijentiri, naslovi i tekst već su u datoteci.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <h3>Crtanje</h3>
+              <p>styles.css primjenjuje varijable, mrežu i tipografiju, pa se prilagođava veličini prozora.</p>
+            </li>
+            <li>
+              <span>04</span>
+              <h3>Ponašanje</h3>
+              <p>main.js vodi izbornik, obrazac za kontakt i brojke na ovoj stranici.</p>
+            </li>
+          </ol>
+        </div>
+
+        <div class="stack-block" id="stack">
+          <p class="eyebrow">Stack</p>
+          <h2>Čime je posao napravljen.</h2>
+          <p>HTML nosi značenje, CSS izgled, a JavaScript ponašanje. Ostatak stacka je kako se aplikacija tipizira, poslužuje, sprema, testira i šalje.</p>
+
+          <div class="stack-layer">
+            <h3>Sučelje</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Dokument</p>
+                <h4>HTML</h4>
+                <p>Semantički dokumenti. Orijentiri, naslovi, obrasci, tablice, mediji i zamjenski tekst. Stranica ima smisla i kad je CSS isključen.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Izgled</p>
+                <h4>CSS</h4>
+                <p>Selektori, kutijasti model, grid i flexbox. Raspored, tipografija i boja prate veličinu prozora.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Jezik</p>
+                <h4>JavaScript</h4>
+                <p>Funkcije, DOM, moduli, promiseovi i petlja događaja. Ponašanje stranice i jezik u kojem je napisan ostatak stacka.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Sučelje</p>
+                <h4>React</h4>
+                <p>Komponente, JSX, props, stanje, hookovi, kontekst, usmjeravanje i obrasci. Brzina pokriva crtanje, lijeno učitavanje i dijeljenje koda.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Tipovi</p>
+                <h4>TypeScript</h4>
+                <p>Tipovi, sučelja, generici, unije, sužavanje i pomoćni tipovi. React komponente tipiziraju se na isti način.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Poslužitelj</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Izvođenje</p>
+                <h4>Node.js</h4>
+                <p>JavaScript na poslužitelju. Moduli, datotečni sustav, tokovi i paketi preko npm-a.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">HTTP</p>
+                <h4>Express</h4>
+                <p>Poslužitelji, usmjeravanje, middleware, kontroleri i obrada grešaka.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">API</p>
+                <h4>REST</h4>
+                <p>Resursi, metode, statusni kodovi i zaglavlja. Autentikacija i autorizacija stoje na zahtjevu.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Podaci</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Relacijski</p>
+                <h4>PostgreSQL</h4>
+                <p>Tablice, veze, spojevi, indeksi i transakcije. Upiti se kroje prema opterećenju.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Dokumenti</p>
+                <h4>MongoDB</h4>
+                <p>Dokumenti, zbirke, upiti i agregacija.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">ORM</p>
+                <h4>Prisma</h4>
+                <p>Tipiziran pristup relacijskim podacima, sa shemom kao izvorom klijenta.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">ORM</p>
+                <h4>Sequelize</h4>
+                <p>Modeli i upiti za SQL baze iz JavaScripta.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">ODM</p>
+                <h4>Mongoose</h4>
+                <p>Sheme, modeli i upiti za MongoDB.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Računi i sigurnost</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Identitet</p>
+                <h4>Autentikacija</h4>
+                <p>Sesije, kolačići, JSON Web Tokeni i OAuth.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Obrana</p>
+                <h4>Sigurnost</h4>
+                <p>XSS, CSRF, SQL injection, raspršivanje lozinki, šifriranje i API-ji koji provjeravaju tko ih zove.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Testiranje</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Jedinica</p>
+                <h4>Jest</h4>
+                <p>Jedinični testovi za JavaScript, na klijentu i na poslužitelju.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Jedinica</p>
+                <h4>Vitest</h4>
+                <p>Brz pokretač jediničnih testova za novije JavaScript projekte.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Komponente</p>
+                <h4>React Testing Library</h4>
+                <p>React komponente testirane onako kako ih osoba koristi, uključujući prolaz kroz cijeli zaslon.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">API</p>
+                <h4>Supertest</h4>
+                <p>HTTP testovi prema Expressu, s bazom odvojenom za test.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Isporuka</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Povijest</p>
+                <h4>Git</h4>
+                <p>Commitovi, grane, sukobi pri spajanju i pull requestovi na GitHubu. Vidi se što se promijenilo i zašto.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Kontejneri</p>
+                <h4>Docker</h4>
+                <p>Imagei, Dockerfileovi i Compose za razvojno okruženje jednako onome koje se objavljuje.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Objava</p>
+                <h4>CI/CD</h4>
+                <p>Hosting, domene, DNS, varijable okruženja i cjevovod koji gradi i objavljuje svaku promjenu.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Host</p>
+                <h4>Vercel</h4>
+                <p>Objava frontenda i cijelog stacka, blizu repozitorija.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Host</p>
+                <h4>Netlify</h4>
+                <p>Hosting statičnih stranica i frontenda, s pregledom za svaku promjenu.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Oblak</p>
+                <h4>AWS</h4>
+                <p>Oblak kad aplikaciji treba više od hostinga za frontend.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Oblik sustava</h3>
+            <div class="stack-grid">
+              <article class="stack-card">
+                <p class="stack-kicker">Brzina</p>
+                <h4>Performanse</h4>
+                <p>Na klijentu: manji paketi, lijeno učitavanje, dijeljenje koda i manje suvišnog crtanja. Na poslužitelju: predmemorija i upiti koji odgovaraju opterećenju.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Arhitektura</p>
+                <h4>Dizajn sustava</h4>
+                <p>Skaliranje, predmemorija, raspodjela opterećenja, redovi i izbor između jednog servisa i više njih. Podaci i kvarovi dio su dizajna.</p>
+              </article>
+              <article class="stack-card">
+                <p class="stack-kicker">Pomoć</p>
+                <h4>AI alati</h4>
+                <p>Pomoć pri kodiranju, pregledu, otklanjanju grešaka, dokumentaciji i testovima. Rezultat i dalje čitamo prije objave.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="stack-layer">
+            <h3>Kako se kod piše</h3>
+            <div class="tags">
+              <span class="tag">Čist kod</span>
+              <span class="tag">Pregled koda</span>
+              <span class="tag">SOLID</span>
+              <span class="tag">DRY</span>
+              <span class="tag">KISS</span>
+              <span class="tag">YAGNI</span>
+              <span class="tag">Obrasci dizajna</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div>
+          <p class="eyebrow">Javite se</p>
+          <h2>Imate projekt?</h2>
+          <p>Recite što vam treba i javit ćemo se.</p>
+        </div>
+        <a class="btn btn-primary" href="contact.html">Započni projekt <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9.5 4.5 13 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="index.html"><strong>AVENOR</strong><span>TECH</span></a>
+      <nav class="footer-nav" aria-label="Podnožje">
+        <a href="index.html">Početna</a>
+        <a href="services.html">Usluge</a>
+        <a href="work.html">Rad</a>
+        <a href="about.html">O nama</a>
+        <a href="stack.html">Stack</a>
+        <a href="contact.html">Kontakt</a>
+      </nav>
+      <div class="social">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.7 3.5a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3 9h3.4v12H3V9Zm6.2 0H12.5v1.64h.05c.46-.87 1.58-1.79 3.25-1.79 3.48 0 4.12 2.29 4.12 5.26V21H16.5v-5.3c0-1.26-.02-2.88-1.76-2.88-1.76 0-2.03 1.37-2.03 2.79V21H9.2V9Z"/></svg></a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.35 6.84 9.7.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.5-1.11-1.5-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.36 1.12 2.94.86.09-.67.35-1.12.63-1.38-2.22-.26-4.55-1.14-4.55-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.8c.85 0 1.7.12 2.5.34 1.9-1.32 2.74-1.05 2.74-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.81 0 .27.18.6.69.49A10.04 10.04 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/></svg></a>
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="0.9" fill="currentColor" stroke="none"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

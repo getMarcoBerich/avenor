@@ -69,11 +69,13 @@ if (runtime) {
 
   if (script) {
     const file = [...document.scripts].find((item) => item.src && item.src.includes("main.js"));
-    script.textContent = file ? "main.js" : "inline";
+    const inlineLabel = document.documentElement.lang === "hr" ? "u stranici" : "inline";
+    script.textContent = file ? "main.js" : inlineLabel;
   }
 
   if (mode) {
-    mode.textContent = document.compatMode === "CSS1Compat" ? "standards" : document.compatMode;
+    const standards = document.documentElement.lang === "hr" ? "standardi" : "standards";
+    mode.textContent = document.compatMode === "CSS1Compat" ? standards : document.compatMode;
   }
 
   if (viewport) {
